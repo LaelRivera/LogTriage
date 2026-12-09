@@ -41,6 +41,8 @@ Assessing 200 entries from ssh_auth_log.txt ...
 Wrote triage_results.csv
 Wrote rule.txt
 ```
+## Demo Screenshots
 
-Put your recording link (or screenshots) here, plus one or two sentences about
-what the tool does and what you would improve next.
+The demo screenshots are located in the demo_screenshots folder.
+
+LogTriage is able to analyze the security logs and identify suspicious activity while also generating detection rules. I would probably improve this by supporting more log formats as we as adding more different detection options.
