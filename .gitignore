@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+results.csv
+results.json
+rule.txt
+ssh_auth_log.txt
+logtriage_starter.py
